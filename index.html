@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>ZipPage — Sites rápidos. Presença forte.</title>
+  <meta name="description" content="Na ZipPage criamos sites e landing pages com design forte, performance de ponta e foco em conversão. Pronto em dias, não em meses." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://zippage.app/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://zippage.app/" />
+  <meta property="og:title"       content="ZipPage — Sites rápidos. Presença forte." />
+  <meta property="og:description" content="Sites e landing pages de alta performance, prontos em dias. Design forte, SEO e foco em conversão." />
+  <meta property="og:image"       content="assets/og-image.png" /> 
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="ZipPage — Sites rápidos. Presença forte." />
+  <meta name="twitter:description" content="Sites e landing pages de alta performance, prontos em dias." />
+  <meta name="twitter:image"       content="assets/og-image.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=DM+Sans:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- ================================================================
+     NAVIGATION
+     ================================================================ -->
+<header id="navbar" role="banner">
+  <div class="nav__inner">
+
+    <a href="#top" class="logo" aria-label="ZipPage — Início">
+      <span class="logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M14 10 L6 20 L14 30"  stroke="#5C83FF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M26 10 L34 20 L26 30" stroke="#5C83FF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M22 8 L16 21 L21 21 L18 32 L24 19 L19 19 Z" fill="#F26A2E"/>
+        </svg>
+      </span>
+      <span style="display:inline-flex;gap:0">
+        <span class="logo__zip">Zip</span><span class="logo__page">Page</span>
+      </span>
+    </a>
+
+    <nav aria-label="Menu principal">
+      <ul class="nav__links" role="list">
+        <li><a href="#beneficios">Benefícios</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#processo">Processo</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+
+    <a href="#contato" class="btn btn--accent btn--sm">Começar agora</a>
+
+    <button class="nav__hamburger" id="menuBtn"
+            aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+
+  </div>
+</header>
+
+<!-- Mobile menu overlay -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Menu de navegação">
+  <button class="mobile-close" id="menuClose" aria-label="Fechar menu">✕</button>
+  <a href="#beneficios" class="mob-link">Benefícios</a>
+  <a href="#servicos"   class="mob-link">Serviços</a>
+  <a href="#processo"   class="mob-link">Processo</a>
+  <a href="#faq"        class="mob-link">FAQ</a>
+  <a href="#contato"    class="mob-link cta-mobile">Começar agora →</a>
+</div>
+
+
+<main>
+
+<!-- ================================================================
+     HERO
+     ================================================================ -->
+<section id="top" class="hero" aria-labelledby="hero-title">
+  <div class="hero__bg-glow"  aria-hidden="true"></div>
+  <div class="hero__bg-glow2" aria-hidden="true"></div>
+
+  <div class="container hero__grid">
+
+    <!-- Copy -->
+    <div class="hero__copy">
+      <div class="hero__chip">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="#F26A2E" aria-hidden="true">
+          <path d="M12 2l2.39 4.84L20 8l-4 3.9.94 5.46L12 14.77 7.06 17.36 8 11.9 4 8l5.61-1.16L12 2z"/>
+        </svg>
+        Agência de sites e landing pages
+      </div>
+
+      <h1 id="hero-title">
+        Páginas que carregam<br/>
+        <span class="accent">rápido</span> e vendem<br/>
+        <span class="word-navy">mais.</span>
+      </h1>
+
+      <p class="hero__lead">
+        Na ZipPage criamos sites e landing pages com design forte,
+        performance de ponta e foco em conversão.
+        Pronto em dias, não em meses.
+      </p>
+
+      <div class="hero__ctas">
+        <a href="#contato" class="btn btn--accent">Quero minha página →</a>
+        <a href="#servicos" class="btn btn--outline">Ver serviços</a>
+      </div>
+
+      <div class="hero__checks" aria-label="Diferenciais">
+        <span>Entrega em 7 dias</span>
+        <span>SEO incluso</span>
+        <span>100% responsivo</span>
+      </div>
+    </div>
+
+    <!-- Visual mock -->
+    <div class="hero__visual" aria-hidden="true">
+      <div class="mock">
+        <div class="mock__dots">
+          <span class="dot dot--r"></span>
+          <span class="dot dot--y"></span>
+          <span class="dot dot--g"></span>
+          <span class="mock__url">zippage.app</span>
+        </div>
+        <div class="mock__body">
+          <div class="bar bar--xs"></div>
+          <div class="bar bar--lg"></div>
+          <div class="bar bar--md"></div>
+          <div class="bar bar--sm"></div>
+          <div class="mock__btns">
+            <div class="mock__btn mock__btn--accent"></div>
+            <div class="mock__btn mock__btn--ghost"></div>
+          </div>
+          <div class="mock__grid">
+            <div></div><div></div><div></div>
+          </div>
+        </div>
+        <div class="mock__badge">Página no ar ⚡</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================================================================
+     MARQUEE STRIP
+     ================================================================ -->
+<div class="strip" aria-label="Tipos de negócio atendidos">
+  <p class="strip__label">Para todos os tipos de negócio</p>
+  <div style="overflow:hidden">
+    <div class="strip__track" aria-hidden="true">
+      <span class="strip__item">Clínicas</span><span class="strip__item">·</span>
+      <span class="strip__item">Advogados</span><span class="strip__item">·</span>
+      <span class="strip__item">Restaurantes</span><span class="strip__item">·</span>
+      <span class="strip__item">Academias</span><span class="strip__item">·</span>
+      <span class="strip__item">Psicólogos</span><span class="strip__item">·</span>
+      <span class="strip__item">Imobiliárias</span><span class="strip__item">·</span>
+      <span class="strip__item">E-commerce</span><span class="strip__item">·</span>
+      <span class="strip__item">Coaches</span><span class="strip__item">·</span>
+      <span class="strip__item">Arquitetos</span><span class="strip__item">·</span>
+      <span class="strip__item">Contadores</span><span class="strip__item">·</span>
+      <!-- duplicated for seamless loop -->
+      <span class="strip__item">Clínicas</span><span class="strip__item">·</span>
+      <span class="strip__item">Advogados</span><span class="strip__item">·</span>
+      <span class="strip__item">Restaurantes</span><span class="strip__item">·</span>
+      <span class="strip__item">Academias</span><span class="strip__item">·</span>
+      <span class="strip__item">Psicólogos</span><span class="strip__item">·</span>
+      <span class="strip__item">Imobiliárias</span><span class="strip__item">·</span>
+      <span class="strip__item">E-commerce</span><span class="strip__item">·</span>
+      <span class="strip__item">Coaches</span><span class="strip__item">·</span>
+      <span class="strip__item">Arquitetos</span><span class="strip__item">·</span>
+      <span class="strip__item">Contadores</span><span class="strip__item">·</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- ================================================================
+     BENEFITS
+     ================================================================ -->
+<section id="beneficios" class="section section--white" aria-labelledby="benefits-title">
+  <div class="container">
+    <p class="eyebrow reveal">Benefícios</p>
+    <h2 class="section__title reveal d1" id="benefits-title">
+      Tudo que sua página precisa para <span class="accent-blue">performar.</span>
+    </h2>
+    <p class="section__lead reveal d2">
+      Não basta ser bonita. Sua página precisa carregar rápido,
+      ranquear bem e converter visitante em cliente.
+    </p>
+
+    <div class="benefits-grid">
+      <article class="feature reveal d1">
+        <div class="feature__icon" aria-hidden="true">⚡</div>
+        <h3>Performance real</h3>
+        <p>Páginas otimizadas que carregam em menos de 2s, mantendo seu visitante focado e reduzindo a taxa de saída.</p>
+      </article>
+      <article class="feature reveal d2">
+        <div class="feature__icon" aria-hidden="true">🔍</div>
+        <h3>SEO desde o dia 1</h3>
+        <p>Estrutura semântica, meta tags e dados estruturados para você ser encontrado nos resultados certos.</p>
+      </article>
+      <article class="feature reveal d3">
+        <div class="feature__icon" aria-hidden="true">📱</div>
+        <h3>100% responsivo</h3>
+        <p>Experiência impecável em qualquer tela — do celular ao monitor 4K — sem comprometimento visual.</p>
+      </article>
+      <article class="feature reveal d4">
+        <div class="feature__icon" aria-hidden="true">🎯</div>
+        <h3>Conversão em primeiro lugar</h3>
+        <p>Cada seção projetada para guiar o visitante naturalmente até o botão de contato ou compra.</p>
+      </article>
+      <article class="feature reveal d5">
+        <div class="feature__icon" aria-hidden="true">🎨</div>
+        <h3>Identidade forte</h3>
+        <p>Design exclusivo que comunica autoridade, diferencia sua marca e cria confiança imediata.</p>
+      </article>
+      <article class="feature reveal d6">
+        <div class="feature__icon" aria-hidden="true">🚀</div>
+        <h3>No ar em dias</h3>
+        <p>Processo enxuto: do briefing à publicação em até 7 dias úteis, sem burocracia nem surpresas.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SERVICES
+     ================================================================ -->
+<section id="servicos" class="section section--surface" aria-labelledby="services-title">
+  <div class="container">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow reveal">Serviços</p>
+        <h2 class="section__title reveal d1" id="services-title">O que entregamos</h2>
+      </div>
+      <a href="#contato" class="link-accent reveal d2">Fale com um especialista →</a>
+    </div>
+
+    <div class="services-grid">
+      <article class="service reveal d1">
+        <span class="service__icon" aria-hidden="true">🚀</span>
+        <h3>Landing Pages</h3>
+        <p>Páginas únicas focadas em uma campanha ou produto. Ideal para tráfego pago, lançamentos e captação de leads — projetadas para converter desde o primeiro acesso.</p>
+      </article>
+      <article class="service reveal d2">
+        <span class="service__icon" aria-hidden="true">💻</span>
+        <h3>Sites institucionais</h3>
+        <p>Presença digital completa com múltiplas páginas, identidade alinhada à sua marca e estrutura pensada para gerar autoridade e confiança no seu mercado.</p>
+      </article>
+      <article class="service reveal d3">
+        <span class="service__icon" aria-hidden="true">✏️</span>
+        <h3>Design exclusivo</h3>
+        <p>Identidade visual e interface sob medida — nada de templates genéricos. Cada projeto nasce do zero para comunicar exatamente o que seu negócio representa.</p>
+      </article>
+      <article class="service reveal d4">
+        <span class="service__icon" aria-hidden="true">📈</span>
+        <h3>Otimização & SEO</h3>
+        <p>Acompanhamento técnico, performance e otimização contínua. Mais visibilidade nos buscadores, mais tráfego qualificado, mais resultado para o seu negócio.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================================
+     DELIVERY DETAIL — alternating rows
+     ================================================================ -->
+<section class="delivery" aria-labelledby="delivery-title">
+  <div class="container">
+    <p class="eyebrow reveal" style="text-align:center">Como entregamos</p>
+    <h2 class="section__title reveal d1" id="delivery-title"
+        style="text-align:center; margin-bottom:64px">
+      Cada detalhe pensado para <span class="accent">gerar resultado.</span>
+    </h2>
+
+    <!-- Row 1: Performance -->
+    <div class="delivery__row reveal">
+      <div class="delivery__text">
+        <span class="eyebrow">Performance & Velocidade</span>
+        <h3>Código limpo que carrega na hora</h3>
+        <p>Sites lentos perdem clientes antes mesmo da página terminar de abrir. Na ZipPage cada linha de código é escrita com performance como prioridade — sem plugins desnecessários, sem peso extra.</p>
+        <ul class="delivery__checks" role="list">
+          <li>Otimização de imagens e assets</li>
+          <li>Minificação e cache configurados</li>
+          <li>Hospedagem de alta performance inclusa</li>
+          <li>SSL gratuito ativo no dia da entrega</li>
+        </ul>
+      </div>
+      <div class="delivery__card" aria-hidden="true">
+        <span class="delivery__card-icon">⚡</span>
+        <div class="delivery__card-title">Performance de ponta</div>
+        <div class="delivery__card-sub">Sites entregues com foco em velocidade real, não em promessa de template.</div>
+        <div class="delivery__card-tags">
+          <span class="delivery__card-tag orange">Carregamento rápido</span>
+          <span class="delivery__card-tag blue">Cache otimizado</span>
+          <span class="delivery__card-tag">SSL ativo</span>
+          <span class="delivery__card-tag">Mobile first</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Row 2: Design (reversed) -->
+    <div class="delivery__row reverse reveal">
+      <div class="delivery__text">
+        <span class="eyebrow">Design & Conversão</span>
+        <h3>Visual forte que guia o visitante</h3>
+        <p>Um bom design não é apenas bonito — ele convence. Cada elemento é posicionado estrategicamente para conduzir o visitante ao contato, agendamento ou compra de forma natural.</p>
+        <ul class="delivery__checks" role="list">
+          <li>Hierarquia visual pensada para conversão</li>
+          <li>CTAs posicionados nos momentos certos</li>
+          <li>Identidade exclusiva, sem templates</li>
+          <li>Copy e layout integrados desde o início</li>
+        </ul>
+      </div>
+      <div class="delivery__card" aria-hidden="true">
+        <span class="delivery__card-icon">🎨</span>
+        <div class="delivery__card-title">Design que converte</div>
+        <div class="delivery__card-sub">Interface criada do zero para o seu negócio — não adaptada de um modelo pronto.</div>
+        <div class="delivery__card-tags">
+          <span class="delivery__card-tag orange">UI exclusiva</span>
+          <span class="delivery__card-tag blue">CRO aplicado</span>
+          <span class="delivery__card-tag">Copy integrado</span>
+          <span class="delivery__card-tag">Responsivo</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================================================================
+     PROCESS
+     ================================================================ -->
+<section id="processo" class="section section--navy" aria-labelledby="process-title">
+  <div class="container">
+    <p class="eyebrow reveal">Processo</p>
+    <h2 class="section__title reveal d1" id="process-title">Simples, rápido, direto ao ponto.</h2>
+    <p class="section__lead reveal d2">
+      Do primeiro contato ao site publicado em até 7 dias úteis.
+      Sem reuniões intermináveis, sem etapas desnecessárias.
+    </p>
+
+    <div class="process-grid">
+      <div class="step reveal d1">
+        <span class="step__n" aria-hidden="true">01</span>
+        <h3>Briefing</h3>
+        <p>Entendemos seu negócio, público-alvo e objetivos em uma call objetiva de 15 minutos.</p>
+      </div>
+      <div class="step reveal d2">
+        <span class="step__n" aria-hidden="true">02</span>
+        <h3>Design</h3>
+        <p>Criamos o layout com sua identidade visual e copy focada em conversão. Você aprova com rodadas livres de ajuste.</p>
+      </div>
+      <div class="step reveal d3">
+        <span class="step__n" aria-hidden="true">03</span>
+        <h3>Desenvolvimento</h3>
+        <p>Construímos a página com código limpo, performance, SEO técnico e responsividade total.</p>
+      </div>
+      <div class="step reveal d4">
+        <span class="step__n" aria-hidden="true">04</span>
+        <h3>No ar</h3>
+        <p>Publicamos, configuramos domínio, SSL e analytics. Sua página pronta para receber e converter visitas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================================
+     FAQ
+     ================================================================ -->
+<section id="faq" class="section section--white" aria-labelledby="faq-title">
+  <div class="container">
+    <div class="faq-wrap">
+      <p class="eyebrow reveal" style="text-align:center">FAQ</p>
+      <h2 class="section__title reveal d1" id="faq-title"
+          style="text-align:center; margin-bottom:48px">
+        Perguntas frequentes
+      </h2>
+
+      <div class="faq-list" role="list">
+
+        <div class="faq-item reveal d1" role="listitem">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq1">
+            Quanto tempo leva para o site ficar no ar?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" id="faq1" role="region">
+            Landing pages ficam prontas em até 5 dias úteis após aprovação do briefing e layout. Sites institucionais levam entre 10 e 15 dias. O prazo começa a contar após a sua aprovação do design — não da assinatura do contrato.
+          </div>
+        </div>
+
+        <div class="faq-item reveal d2" role="listitem">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq2">
+            Precisarei ter domínio e hospedagem contratados?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" id="faq2" role="region">
+            Não necessariamente. Podemos orientar e cuidar de todo o processo de registro de domínio e contratação de hospedagem por você, ou trabalhar com o que você já possui. Você decide.
+          </div>
+        </div>
+
+        <div class="faq-item reveal d3" role="listitem">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq3">
+            Posso pedir alterações depois da entrega?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" id="faq3" role="region">
+            Durante o desenvolvimento as rodadas de ajuste são livres. Após a publicação, oferecemos suporte e planos de manutenção mensal para manter o site sempre atualizado e funcionando.
+          </div>
+        </div>
+
+        <div class="faq-item reveal d4" role="listitem">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq4">
+            O site vai aparecer no Google?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" id="faq4" role="region">
+            Todo projeto entregue pela ZipPage já sai com SEO técnico configurado: meta tags, sitemap, schema markup, integração com Google Analytics e Google Search Console. Para negócios locais, configuramos SEO local para sua cidade.
+          </div>
+        </div>
+
+        <div class="faq-item reveal d5" role="listitem">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq5">
+            Vocês criam o conteúdo e os textos do site?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" id="faq5" role="region">
+            Sim. O copywriting focado em conversão está incluso no processo. Trabalhamos em conjunto com você para entender seu negócio e escrever textos que comunicam valor e conduzem à ação.
+          </div>
+        </div>
+
+        <div class="faq-item reveal d6" role="listitem">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq6">
+            Como funciona o pagamento?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" id="faq6" role="region">
+            50% na aprovação do projeto e 50% na entrega, antes da publicação. Aceitamos Pix, cartão de crédito ou boleto. Projetos maiores podem ser parcelados — converse com a gente.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================================
+     CTA FINAL
+     ================================================================ -->
+<section id="contato" class="cta-section" aria-labelledby="cta-title">
+  <div class="container">
+    <div class="cta-box reveal">
+      <div class="cta-box__glow"  aria-hidden="true"></div>
+      <div class="cta-box__glow2" aria-hidden="true"></div>
+      <h2 id="cta-title">Pronto para uma página que <span class="accent">vende?</span></h2>
+      <p>Conte sua ideia em uma call de 15 minutos. Saímos com um plano claro de execução — sem compromisso.</p>
+      <div class="cta-box__btns">
+        <a href="https://wa.me/5555991818723"
+          target="_blank"
+          rel="noopener noreferrer"
+           class="btn btn--accent"
+           aria-label="Solicitar orçamento no WhatsApp">
+          Solicitar Orçamento →
+        </a>
+        <a href="https://wa.me/5555991818723"
+           target="_blank" rel="noopener noreferrer"
+           class="btn btn--outline-light"
+           aria-label="Falar no WhatsApp">
+          WhatsApp
+        </a>
+      </div>
+      <p class="cta-note">Sem compromisso · Resposta em até 24h · Atendimento humano</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+
+<!-- ================================================================
+     FOOTER
+     ================================================================ -->
+<footer role="contentinfo">
+  <div class="container footer__inner">
+
+    <a href="#top" class="logo" aria-label="ZipPage — voltar ao início">
+      <span class="logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M14 10 L6 20 L14 30"  stroke="#5C83FF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M26 10 L34 20 L26 30" stroke="#5C83FF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M22 8 L16 21 L21 21 L18 32 L24 19 L19 19 Z" fill="#F26A2E"/>
+        </svg>
+      </span>
+      <span style="display:inline-flex;gap:0">
+        <span class="logo__zip">Zip</span><span class="logo__page">Page</span>
+      </span>
+    </a>
+
+    <p class="footer__copy">© <span id="year"></span> ZipPage. Todos os direitos reservados.</p>
+
+    <div class="footer__social" aria-label="Redes sociais">
+      <a href="https://instagram.com/zippage.web"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Instagram @zippage.web">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+        </svg>
+      </a>
+      <a href="https://wa.me/5555991818723"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="WhatsApp">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+          <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.555 4.115 1.524 5.847L0 24l6.31-1.504A11.938 11.938 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.006-1.369l-.36-.213-3.727.888.909-3.638-.234-.374A9.818 9.818 0 1112 21.818z"/>
+        </svg>
+      </a>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- Scripts -->
+<script src="js/main.js"></script>
+</body>
+</html>
