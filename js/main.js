@@ -26,11 +26,13 @@ document.addEventListener('DOMContentLoaded', () => {
     mobileMenu.classList.add('open');
     menuBtn.setAttribute('aria-expanded', 'true');
     document.body.style.overflow = 'hidden';
+    menuClose.focus();
   }
   function closeMenu() {
     mobileMenu.classList.remove('open');
     menuBtn.setAttribute('aria-expanded', 'false');
     document.body.style.overflow = '';
+    menuBtn.focus();
   }
 
   if (menuBtn)   menuBtn.addEventListener('click', openMenu);
@@ -55,37 +57,28 @@ document.addEventListener('DOMContentLoaded', () => {
     }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
     revealEls.forEach(el => io.observe(el));
   } else {
-    /* Fallback for older browsers */
     revealEls.forEach(el => el.classList.add('visible'));
   }
 
-  /* ── FAQ accordion ── */
+  /* ── FAQ accordion — com scrollHeight dinâmico ── */
   document.querySelectorAll('.faq-q').forEach(btn => {
     btn.addEventListener('click', () => {
       const item   = btn.closest('.faq-item');
+      const answer = item.querySelector('.faq-a');
       const isOpen = item.classList.contains('open');
 
-      /* Close all */
+      /* Fecha todos */
       document.querySelectorAll('.faq-item').forEach(i => {
         i.classList.remove('open');
         i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+        i.querySelector('.faq-a').style.maxHeight = null;
       });
 
-      /* Open clicked if it was closed */
+      /* Abre o clicado, se estava fechado */
       if (!isOpen) {
         item.classList.add('open');
         btn.setAttribute('aria-expanded', 'true');
-      }
-    });
-  });
-
-  /* ── Smooth scroll for anchor links ── */
-  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', e => {
-      const target = document.querySelector(anchor.getAttribute('href'));
-      if (target) {
-        e.preventDefault();
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        answer.style.maxHeight = answer.scrollHeight + 'px';
       }
     });
   });
