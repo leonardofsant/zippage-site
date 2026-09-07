@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Portfólio de Sites e Landing Pages | ZipPage</title>
+  <meta name="description" content="Veja os projetos de sites e landing pages desenvolvidos pela ZipPage: performance, design autoral e SEO técnico para negócios reais." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.zippage.com.br/portfolio.html" />
+
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://www.zippage.com.br/portfolio.html" />
+  <meta property="og:title"       content="Portfólio de Sites e Landing Pages | ZipPage" />
+  <meta property="og:description" content="Veja os projetos de sites e landing pages desenvolvidos pela ZipPage: performance, design autoral e SEO técnico para negócios reais." />
+  <meta property="og:image"       content="https://www.zippage.com.br/assets/og-image.png" />
+  <meta property="og:locale"      content="pt_BR" />
+  <meta property="og:site_name"   content="ZipPage" />
+
+  <link rel="icon"             type="image/svg+xml"  href="/assets/favicon.svg" />
+  <meta name="theme-color" content="#14163A" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=DM+Sans:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/portfolio.css" />
+</head>
+<body>
+
+<header id="navbar" role="banner">
+  <div class="nav__inner">
+    <a href="index.html#top" class="logo" aria-label="ZipPage — Início">
+      <span class="logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M14 10 L6 20 L14 30"  stroke="#5C83FF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M26 10 L34 20 L26 30" stroke="#5C83FF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M22 8 L16 21 L21 21 L18 32 L24 19 L19 19 Z" fill="#F26A2E"/>
+        </svg>
+      </span>
+      <span style="display:inline-flex;gap:0">
+        <span class="logo__zip">Zip</span><span class="logo__page">Page</span>
+      </span>
+    </a>
+    <nav aria-label="Menu principal">
+      <ul class="nav__links" role="list">
+        <li><a href="index.html#beneficios">Benefícios</a></li>
+        <li><a href="index.html#servicos">Serviços</a></li>
+        <li><a href="portfolio.html">Portfólio</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <a href="index.html#contato" class="btn btn--accent btn--sm">Começar agora</a>
+    <button class="nav__hamburger" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Menu de navegação" aria-modal="true">
+  <button class="mobile-close" id="menuClose" aria-label="Fechar menu">✕</button>
+  <a href="index.html#beneficios" class="mob-link">Benefícios</a>
+  <a href="index.html#servicos"   class="mob-link">Serviços</a>
+  <a href="portfolio.html"        class="mob-link">Portfólio</a>
+  <a href="index.html#faq"        class="mob-link">FAQ</a>
+  <a href="index.html#contato"    class="mob-link cta-mobile">Começar agora →</a>
+</div>
+
+<main>
+
+  <section class="portfolio-hero">
+    <div class="container">
+      <p class="eyebrow reveal">Portfólio</p>
+      <h1 class="portfolio-hero__title reveal d1">Projetos reais, resultado real.</h1>
+      <p class="section__lead reveal d2" style="color:rgba(255,255,255,.65)">
+        Cada projeto listado aqui está no ar, com performance, SEO técnico e identidade visual próprios do negócio, não de um template.
+      </p>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+
+      <div class="portfolio-filters reveal" role="group" aria-label="Filtrar projetos por nicho">
+        <button class="filter-btn is-active" data-filter="todos">Todos</button>
+        <button class="filter-btn" data-filter="automotivo">Automotivo</button>
+        <button class="filter-btn" data-filter="servicos">Serviços</button>
+      </div>
+
+      <div class="portfolio-grid-full" id="portfolioGrid">
+
+        <article class="portfolio-card portfolio-card--light reveal d1" data-tags="automotivo">
+          <div class="portfolio-card__media">
+            <div class="browser-chrome" aria-hidden="true">
+              <span class="browser-chrome__dot"></span><span class="browser-chrome__dot"></span><span class="browser-chrome__dot"></span>
+              <span class="browser-chrome__url">sm-estetica-automotiva.vercel.app</span>
+            </div>
+            <picture>
+              <source srcset="assets/portfolio/sm-estetica-real.webp" type="image/webp">
+              <img src="assets/portfolio/sm-estetica-real.jpg" alt="Prévia do site da Santa Maria Estética Automotiva" loading="lazy" width="640" height="420" />
+            </picture>
+          </div>
+          <div class="portfolio-card__body">
+            <span class="portfolio-card__tag">Estética automotiva</span>
+            <h3>Santa Maria Estética Automotiva</h3>
+            <p>Hero em vídeo, slider de antes/depois com scroll e SEO técnico completo (schema, WebP, fontes locais).</p>
+          </div>
+        </article>
+
+        <article class="portfolio-card portfolio-card--light reveal d2" data-tags="servicos automotivo">
+          <div class="portfolio-card__media">
+            <div class="browser-chrome" aria-hidden="true">
+              <span class="browser-chrome__dot"></span><span class="browser-chrome__dot"></span><span class="browser-chrome__dot"></span>
+              <span class="browser-chrome__url">guinchossantamaria.com.br</span>
+            </div>
+            <picture>
+              <source srcset="assets/portfolio/guinchos-sm-real.webp" type="image/webp">
+              <img src="assets/portfolio/guinchos-sm-real.jpg" alt="Prévia do site da Guinchos Santa Maria" loading="lazy" width="640" height="420" />
+            </picture>
+          </div>
+          <div class="portfolio-card__body">
+            <span class="portfolio-card__tag">Serviços de reboque</span>
+            <h3>Guinchos Santa Maria</h3>
+            <p>Ciclo completo de otimização de performance: fontes self-hosted, GPU compositing e contraste WCAG AA.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="portfolio-empty" id="portfolioEmpty" hidden>Nenhum projeto nessa categoria ainda. Em breve!</p>
+    </div>
+  </section>
+
+  <section id="contato" class="cta-section" aria-labelledby="cta-title-p">
+    <div class="container">
+      <div class="cta-box reveal">
+        <div class="cta-box__glow"  aria-hidden="true"></div>
+        <div class="cta-box__glow2" aria-hidden="true"></div>
+        <h2 id="cta-title-p">Quer ser o próximo <span class="accent">projeto daqui?</span></h2>
+        <p>Conte sua ideia em uma conversa rápida. Saímos com um plano claro de execução, sem compromisso.</p>
+        <div class="cta-box__btns">
+          <a href="https://wa.me/5555991818723?text=Ol%C3%A1%2C%20vim%20pelo%20portf%C3%B3lio%20da%20ZipPage%20e%20quero%20solicitar%20um%20or%C3%A7amento."
+             target="_blank" rel="noopener noreferrer" class="btn btn--accent"
+             aria-label="Solicitar orçamento via WhatsApp">
+            Solicitar Orçamento no WhatsApp →
+          </a>
+        </div>
+        <p class="cta-note">Sem compromisso · Resposta em até 24h · Atendimento humano</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer role="contentinfo">
+  <div class="container footer__inner">
+    <a href="index.html#top" class="logo" aria-label="ZipPage — voltar ao início">
+      <span class="logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="20" height="20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M14 10 L6 20 L14 30"  stroke="#5C83FF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M26 10 L34 20 L26 30" stroke="#5C83FF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M22 8 L16 21 L21 21 L18 32 L24 19 L19 19 Z" fill="#F26A2E"/>
+        </svg>
+      </span>
+      <span style="display:inline-flex;gap:0">
+        <span class="logo__zip">Zip</span><span class="logo__page">Page</span>
+      </span>
+    </a>
+    <p class="footer__copy">© <span id="year">2026</span> ZipPage. Todos os direitos reservados.</p>
+    <div class="footer__social" aria-label="Redes sociais">
+      <a href="https://instagram.com/zippage.sites" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+      </a>
+      <a href="https://wa.me/5555991818723" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.555 4.115 1.524 5.847L0 24l6.31-1.504A11.938 11.938 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.006-1.369l-.36-.213-3.727.888.909-3.638-.234-.374A9.818 9.818 0 1112 21.818z"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/portfolio.js"></script>
+</body>
+</html>

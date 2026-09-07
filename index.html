@@ -59,7 +59,7 @@
       "addressCountry": "BR"
     },
     "sameAs": [
-      "https://instagram.com/zippage.web"
+      "https://instagram.com/zippage.sites"
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
@@ -132,7 +132,7 @@
         "name": "Como funciona o pagamento?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "50% na aprovação do projeto e 50% na entrega, antes da publicação. Aceitamos Pix, cartão de crédito ou boleto. Projetos maiores podem ser parcelados - converse com a gente."
+          "text": "Trabalhamos com Pix e cartão de crédito: 50% na entrada e o restante na entrega do projeto. O pagamento no cartão pode ser parcelado."
         }
       }
     ]
@@ -201,104 +201,106 @@
 <main>
 
 <!-- ================================================================
-     HERO
+     HERO — vídeo em loop, cinematográfico
      ================================================================ -->
 <section id="top" class="hero" aria-labelledby="hero-title">
-  <div class="hero__bg-glow"  aria-hidden="true"></div>
-  <div class="hero__bg-glow2" aria-hidden="true"></div>
+
+  <div class="hero__media" aria-hidden="true">
+    <img
+      src="assets/video/hero-poster.webp"
+      class="hero__poster"
+      id="heroPoster"
+      alt=""
+      fetchpriority="high"
+    />
+    <video
+      id="heroVideo"
+      class="hero__video"
+      poster="assets/video/hero-poster.webp"
+      autoplay muted loop playsinline preload="none"
+      aria-hidden="true"
+    >
+      <source src="assets/video/hero-mobile.webm"  type="video/webm" media="(max-width: 720px)">
+      <source src="assets/video/hero-mobile.mp4"   type="video/mp4"  media="(max-width: 720px)">
+      <source src="assets/video/hero-desktop.webm" type="video/webm">
+      <source src="assets/video/hero-desktop.mp4"  type="video/mp4">
+    </video>
+    <div class="hero__scrim"></div>
+  </div>
 
   <div class="container hero__grid">
 
-    <!-- Copy -->
     <div class="hero__copy">
       <div class="hero__chip">
         <svg viewBox="0 0 24 24" width="14" height="14" fill="#F26A2E" aria-hidden="true">
           <path d="M12 2l2.39 4.84L20 8l-4 3.9.94 5.46L12 14.77 7.06 17.36 8 11.9 4 8l5.61-1.16L12 2z"/>
         </svg>
-       Agência de Sites e Landing Pages · Santa Maria RS e Todo o Brasil
+        Agência Digital · Santa Maria RS e Todo o Brasil
       </div>
 
-      <h1 id="hero-title">
-        Páginas que carregam<br/>
-        <span class="accent">rápido</span> e vendem<br/>
-        <span class="word-navy">mais.</span>
+      <h1 id="hero-title" class="hero__title">
+        <span class="hero__line"><span class="hero__word">Experiências</span></span>
+        <span class="hero__line"><span class="hero__word">digitais</span> <span class="hero__word accent">que</span></span>
+        <span class="hero__line"><span class="hero__word word-navy">performam.</span></span>
       </h1>
 
       <!-- H2 oculto visualmente mas indexável pelo Google -->
       <p class="hero__seo-subtitle">
-        Criamos sites e landing pages profissionais para empresas e negócios locais, com SEO incluso, carregamento rápido e foco em conversão.
+        A ZipPage cria sites e landing pages com design autoral, SEO e alta performance, feitos para destacar sua marca e transformar visitas em oportunidades.
       </p>
 
       <div class="hero__ctas">
-        <a href="#contato" class="btn btn--accent">Quero minha página →</a>
-        <a href="#servicos" class="link-cta-secondary">Ver serviços</a>
+        <a href="#contato" class="btn btn--accent">Quero meu site →</a>
+        <a href="#portfolio" class="link-cta-secondary">Ver projetos</a>
       </div>
 
       <div class="hero__checks" aria-label="Diferenciais">
-        <span aria-label="Confirmado: Design exclusivo">Design exclusivo</span>
+        <span aria-label="Confirmado: Design autoral">Design autoral</span>
         <span aria-label="Confirmado: SEO incluso">SEO incluso</span>
-        <span aria-label="Confirmado: 100% responsivo">100% responsivo</span>
-      </div>
-    </div>
-
-    <!-- Visual mock -->
-    <div class="hero__visual" aria-hidden="true">
-      <div class="mock">
-        <div class="mock__dots">
-          <span class="dot dot--r"></span>
-          <span class="dot dot--y"></span>
-          <span class="dot dot--g"></span>
-          <span class="mock__url">zippage.com.br</span>
-        </div>
-        <div class="mock__body">
-          <div class="bar bar--xs"></div>
-          <div class="bar bar--lg"></div>
-          <div class="bar bar--md"></div>
-          <div class="bar bar--sm"></div>
-          <div class="mock__btns">
-            <div class="mock__btn mock__btn--accent"></div>
-            <div class="mock__btn mock__btn--ghost"></div>
-          </div>
-          <div class="mock__grid">
-            <div></div><div></div><div></div>
-          </div>
-        </div>
-        <div class="mock__badge">Página no ar ⚡</div>
+        <span aria-label="Confirmado: Performance real">Performance real</span>
       </div>
     </div>
 
   </div>
+
+  <a href="#beneficios" class="hero__scroll-cue" aria-label="Rolar para ver mais">
+    <span></span>
+  </a>
 </section>
 
 
 <!-- ================================================================
-     MARQUEE STRIP
+     MARQUEE STRIP — tipos de negócio atendidos
      ================================================================ -->
 <div class="strip" aria-label="Tipos de negócio atendidos">
-  <p class="strip__label">Para todos os tipos de negócio</p>
+  <p class="strip__label">Para todo tipo de negócio</p>
   <div style="overflow:hidden">
     <div class="strip__track" aria-hidden="true">
-      <span class="strip__item">Clínicas</span><span class="strip__sep">·</span>
       <span class="strip__item">Advogados</span><span class="strip__sep">·</span>
-      <span class="strip__item">Restaurantes</span><span class="strip__sep">·</span>
-      <span class="strip__item">Academias</span><span class="strip__sep">·</span>
-      <span class="strip__item">Psicólogos</span><span class="strip__sep">·</span>
-      <span class="strip__item">Imobiliárias</span><span class="strip__sep">·</span>
-      <span class="strip__item">E-commerce</span><span class="strip__sep">·</span>
-      <span class="strip__item">Coaches</span><span class="strip__sep">·</span>
+      <span class="strip__item">Personal Trainers</span><span class="strip__sep">·</span>
       <span class="strip__item">Arquitetos</span><span class="strip__sep">·</span>
-      <span class="strip__item">Contadores</span><span class="strip__sep">·</span>
-      <!-- duplicated for seamless loop -->
+      <span class="strip__item">Psicólogos</span><span class="strip__sep">·</span>
+      <span class="strip__item">Dentistas</span><span class="strip__sep">·</span>
+      <span class="strip__item">E-commerce</span><span class="strip__sep">·</span>
       <span class="strip__item">Clínicas</span><span class="strip__sep">·</span>
-      <span class="strip__item">Advogados</span><span class="strip__sep">·</span>
-      <span class="strip__item">Restaurantes</span><span class="strip__sep">·</span>
       <span class="strip__item">Academias</span><span class="strip__sep">·</span>
-      <span class="strip__item">Psicólogos</span><span class="strip__sep">·</span>
-      <span class="strip__item">Imobiliárias</span><span class="strip__sep">·</span>
-      <span class="strip__item">E-commerce</span><span class="strip__sep">·</span>
+      <span class="strip__item">Restaurantes</span><span class="strip__sep">·</span>
+      <span class="strip__item">Lojas</span><span class="strip__sep">·</span>
       <span class="strip__item">Coaches</span><span class="strip__sep">·</span>
+      <span class="strip__item">Imobiliárias</span><span class="strip__sep">·</span>
+      <!-- duplicado para loop contínuo -->
+      <span class="strip__item">Advogados</span><span class="strip__sep">·</span>
+      <span class="strip__item">Personal Trainers</span><span class="strip__sep">·</span>
       <span class="strip__item">Arquitetos</span><span class="strip__sep">·</span>
-      <span class="strip__item">Contadores</span><span class="strip__sep">·</span>
+      <span class="strip__item">Psicólogos</span><span class="strip__sep">·</span>
+      <span class="strip__item">Dentistas</span><span class="strip__sep">·</span>
+      <span class="strip__item">E-commerce</span><span class="strip__sep">·</span>
+      <span class="strip__item">Clínicas</span><span class="strip__sep">·</span>
+      <span class="strip__item">Academias</span><span class="strip__sep">·</span>
+      <span class="strip__item">Restaurantes</span><span class="strip__sep">·</span>
+      <span class="strip__item">Lojas</span><span class="strip__sep">·</span>
+      <span class="strip__item">Coaches</span><span class="strip__sep">·</span>
+      <span class="strip__item">Imobiliárias</span><span class="strip__sep">·</span>
     </div>
   </div>
 </div>
@@ -338,7 +340,7 @@
           <svg viewBox="0 0 24 24" fill="none" width="22" height="22" stroke="#F26A2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
         </div>
         <h3>100% responsivo</h3>
-        <p>Experiência impecável em qualquer tela - do celular ao monitor 4K - sem comprometimento visual.</p>
+        <p>Experiência impecável em qualquer tela, do celular ao monitor 4K, sem comprometimento visual.</p>
       </article>
       <article class="feature reveal d4">
         <div class="feature__icon" aria-hidden="true">
@@ -367,6 +369,62 @@
 
 
 <!-- ================================================================
+     PORTFOLIO
+     ================================================================ -->
+<section id="portfolio" class="section section--navy portfolio" aria-labelledby="portfolio-title">
+  <div class="container">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow reveal">Portfólio</p>
+        <h2 class="section__title reveal d1" id="portfolio-title" style="color:#fff">Projetos que já estão no ar</h2>
+      </div>
+      <a href="portfolio.html" class="link-accent reveal d2">Ver todos os projetos →</a>
+    </div>
+
+    <div class="portfolio-grid">
+
+      <article class="portfolio-card reveal d1">
+        <div class="portfolio-card__media">
+          <div class="browser-chrome" aria-hidden="true">
+            <span class="browser-chrome__dot"></span><span class="browser-chrome__dot"></span><span class="browser-chrome__dot"></span>
+            <span class="browser-chrome__url">sm-estetica-automotiva.vercel.app</span>
+          </div>
+          <picture>
+            <source srcset="assets/portfolio/sm-estetica-real.webp" type="image/webp">
+            <img src="assets/portfolio/sm-estetica-real.jpg" alt="Prévia do site da Santa Maria Estética Automotiva" loading="lazy" width="640" height="420" />
+          </picture>
+        </div>
+        <div class="portfolio-card__body">
+          <span class="portfolio-card__tag">Estética automotiva</span>
+          <h3>Santa Maria Estética Automotiva</h3>
+          <p>Landing page com vídeo em loop no hero, slider de antes/depois e SEO técnico completo.</p>
+        </div>
+      </article>
+
+      <article class="portfolio-card reveal d2">
+        <div class="portfolio-card__media">
+          <div class="browser-chrome" aria-hidden="true">
+            <span class="browser-chrome__dot"></span><span class="browser-chrome__dot"></span><span class="browser-chrome__dot"></span>
+            <span class="browser-chrome__url">guinchossantamaria.com.br</span>
+          </div>
+          <picture>
+            <source srcset="assets/portfolio/guinchos-sm-real.webp" type="image/webp">
+            <img src="assets/portfolio/guinchos-sm-real.jpg" alt="Prévia do site da Guinchos Santa Maria" loading="lazy" width="640" height="420" />
+          </picture>
+        </div>
+        <div class="portfolio-card__body">
+          <span class="portfolio-card__tag">Serviços de reboque</span>
+          <h3>Guinchos Santa Maria</h3>
+          <p>Otimização de performance de ponta a ponta, de fontes ao GPU compositing, com PageSpeed no topo.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================================
      SERVICES
      ================================================================ -->
 <section id="servicos" class="section section--surface" aria-labelledby="services-title">
@@ -385,7 +443,7 @@
           <svg viewBox="0 0 24 24" fill="none" width="28" height="28" stroke="#5C83FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
         </span>
         <h3>Landing Pages</h3>
-        <p>Páginas únicas focadas em uma campanha ou produto. Ideal para tráfego pago, lançamentos e captação de leads - projetadas para converter desde o primeiro acesso.</p>
+        <p>Páginas únicas focadas em uma campanha ou produto. Ideal para tráfego pago, lançamentos e captação de leads, projetadas para converter desde o primeiro acesso.</p>
       </article>
       <article class="service reveal d2">
         <span class="service__icon" aria-hidden="true">
@@ -399,7 +457,7 @@
           <svg viewBox="0 0 24 24" fill="none" width="28" height="28" stroke="#5C83FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
         </span>
         <h3>Design exclusivo</h3>
-        <p>Identidade visual e interface sob medida — nada de templates genéricos. Cada projeto nasce do zero para comunicar exatamente o que seu negócio representa.</p>
+        <p>Identidade visual e interface sob medida, sem templates genéricos. Cada projeto nasce do zero para comunicar exatamente o que seu negócio representa.</p>
       </article>
       <article class="service reveal d4">
         <span class="service__icon" aria-hidden="true">
@@ -435,7 +493,7 @@
       <div class="delivery__text">
         <span class="eyebrow">Performance & Velocidade</span>
         <h3>Código limpo que carrega na hora</h3>
-        <p>Sites lentos perdem clientes antes mesmo da página terminar de abrir. Na ZipPage cada linha de código é escrita com performance como prioridade - sem plugins desnecessários, sem peso extra.</p>
+        <p>Sites lentos perdem clientes antes mesmo da página terminar de abrir. Na ZipPage, cada linha de código é escrita com performance como prioridade, sem plugins desnecessários e sem peso extra.</p>
         <ul class="delivery__checks" role="list">
           <li>Otimização de imagens e assets</li>
           <li>Minificação e cache configurados</li>
@@ -463,7 +521,7 @@
       <div class="delivery__text">
         <span class="eyebrow">Design & Conversão</span>
         <h3>Visual forte que guia o visitante</h3>
-        <p>Um bom design não é apenas bonito - ele convence. Cada elemento é posicionado estrategicamente para conduzir o visitante ao contato, agendamento ou compra de forma natural.</p>
+        <p>Um bom design não é apenas bonito: ele convence. Cada elemento é posicionado estrategicamente para conduzir o visitante ao contato, agendamento ou compra de forma natural.</p>
         <ul class="delivery__checks" role="list">
           <li>Hierarquia visual pensada para conversão</li>
           <li>CTAs posicionados nos momentos certos</li>
@@ -476,7 +534,7 @@
           <svg viewBox="0 0 24 24" fill="none" width="36" height="36" stroke="#5C83FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="10.5" r="2.5"/><circle cx="8.5" cy="7.5" r="2.5"/><circle cx="6.5" cy="12.5" r="2.5"/><path d="M12 20a7 7 0 007-7H5a7 7 0 007 7z"/></svg>
         </span>
         <div class="delivery__card-title">Design que converte</div>
-        <div class="delivery__card-sub">Interface criada do zero para o seu negócio — não adaptada de um modelo pronto.</div>
+        <div class="delivery__card-sub">Interface criada do zero para o seu negócio, não adaptada de um modelo pronto.</div>
         <div class="delivery__card-tags">
           <span class="delivery__card-tag orange">UI exclusiva</span>
           <span class="delivery__card-tag blue">CRO aplicado</span>
@@ -598,7 +656,7 @@
             <span class="faq-icon" aria-hidden="true">+</span>
           </button>
           <div class="faq-a" id="faq6" role="region">
-            50% na aprovação do projeto e 50% na entrega, antes da publicação. Aceitamos Pix, cartão de crédito ou boleto. Projetos maiores podem ser parcelados - converse com a gente.
+            Trabalhamos com Pix e cartão de crédito: 50% na entrada e o restante na entrega do projeto. O pagamento no cartão pode ser parcelado.
           </div>
         </div>
 
@@ -617,7 +675,7 @@
       <div class="cta-box__glow"  aria-hidden="true"></div>
       <div class="cta-box__glow2" aria-hidden="true"></div>
       <h2 id="cta-title">Pronto para uma página que <span class="accent">vende?</span></h2>
-      <p>Conte sua ideia em uma conversa rápida. Saímos com um plano claro de execução — sem compromisso.</p>
+      <p>Conte sua ideia em uma conversa rápida. Saímos com um plano claro de execução, sem compromisso.</p>
       <div class="cta-box__btns">
         <a href="https://wa.me/5555991818723?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20ZipPage%20e%20quero%20solicitar%20um%20or%C3%A7amento."
            target="_blank"
@@ -657,9 +715,9 @@
     <p class="footer__copy">© <span id="year">2026</span> ZipPage. Todos os direitos reservados.</p>
 
     <div class="footer__social" aria-label="Redes sociais">
-      <a href="https://instagram.com/zippage.web"
+      <a href="https://instagram.com/zippage.sites"
          target="_blank" rel="noopener noreferrer"
-         aria-label="Instagram @zippage.web">
+         aria-label="Instagram @zippage.sites">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
           <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
         </svg>

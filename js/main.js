@@ -8,6 +8,38 @@ document.addEventListener('DOMContentLoaded', () => {
   const yearEl = document.getElementById('year');
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
+  /* ── Hero video: reduced-motion aware, fade-in, pausa fora da viewport ── */
+  const heroVideo  = document.getElementById('heroVideo');
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (heroVideo) {
+    if (prefersReducedMotion) {
+      /* Não carrega nem toca o vídeo — o poster já cumpre o papel visual */
+      heroVideo.remove();
+    } else {
+      heroVideo.addEventListener('canplay', () => {
+        heroVideo.classList.add('is-ready');
+      }, { once: true });
+
+      /* Carrega o vídeo só quando o hero está prestes a entrar na tela */
+      if ('IntersectionObserver' in window) {
+        const videoIO = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              heroVideo.play().catch(() => {});
+            } else {
+              heroVideo.pause();
+            }
+          });
+        }, { threshold: 0.1 });
+        videoIO.observe(heroVideo);
+        heroVideo.load();
+      } else {
+        heroVideo.load();
+      }
+    }
+  }
+
   /* ── Nav scroll shadow ── */
   const navbar = document.getElementById('navbar');
   if (navbar) {
