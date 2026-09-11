@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const yearEl = document.getElementById('year');
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-  /* ── Hero video: reduced-motion aware, fade-in, pausa fora da viewport ── */
+  /* ── Hero video: fonte única escolhida via JS (evita baixar as 4 variantes) ── */
   const heroVideo  = document.getElementById('heroVideo');
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -17,11 +17,20 @@ document.addEventListener('DOMContentLoaded', () => {
       /* Não carrega nem toca o vídeo — o poster já cumpre o papel visual */
       heroVideo.remove();
     } else {
+      const sourceEl    = heroVideo.querySelector('source');
+      const isMobile    = window.matchMedia('(max-width: 720px)').matches;
+      const supportsWebm = heroVideo.canPlayType('video/webm; codecs="vp9"') !== '';
+      const base = isMobile ? 'hero-mobile' : 'hero-desktop';
+      const ext  = supportsWebm ? 'webm' : 'mp4';
+
+      /* Define UMA única fonte antes de qualquer load(), sem <source> concorrentes */
+      sourceEl.setAttribute('src', `assets/video/${base}.${ext}`);
+      sourceEl.setAttribute('type', ext === 'webm' ? 'video/webm' : 'video/mp4');
+
       heroVideo.addEventListener('canplay', () => {
         heroVideo.classList.add('is-ready');
       }, { once: true });
 
-      /* Carrega o vídeo só quando o hero está prestes a entrar na tela */
       if ('IntersectionObserver' in window) {
         const videoIO = new IntersectionObserver((entries) => {
           entries.forEach(entry => {
@@ -33,10 +42,10 @@ document.addEventListener('DOMContentLoaded', () => {
           });
         }, { threshold: 0.1 });
         videoIO.observe(heroVideo);
-        heroVideo.load();
       } else {
-        heroVideo.load();
+        heroVideo.play().catch(() => {});
       }
+      heroVideo.load();
     }
   }
 
@@ -92,12 +101,13 @@ document.addEventListener('DOMContentLoaded', () => {
     revealEls.forEach(el => el.classList.add('visible'));
   }
 
-  /* ── FAQ accordion — com scrollHeight dinâmico ── */
+  /* ── FAQ accordion — com scrollHeight dinâmico (lê antes de escrever no DOM, evita forced reflow) ── */
   document.querySelectorAll('.faq-q').forEach(btn => {
     btn.addEventListener('click', () => {
       const item   = btn.closest('.faq-item');
       const answer = item.querySelector('.faq-a');
       const isOpen = item.classList.contains('open');
+      const targetHeight = isOpen ? null : answer.scrollHeight + 'px'; // leitura ANTES de qualquer escrita
 
       /* Fecha todos */
       document.querySelectorAll('.faq-item').forEach(i => {
@@ -110,7 +120,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (!isOpen) {
         item.classList.add('open');
         btn.setAttribute('aria-expanded', 'true');
-        answer.style.maxHeight = answer.scrollHeight + 'px';
+        answer.style.maxHeight = targetHeight;
       }
     });
   });

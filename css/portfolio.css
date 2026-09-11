@@ -9,6 +9,8 @@
   font-size: clamp(30px, 4.5vw, 52px); color: #fff;
   margin-bottom: 16px; max-width: 620px;
 }
+/* Fundo navy: laranja vibrante já tem contraste suficiente (5.7:1) */
+.portfolio-hero .eyebrow { color: var(--orange); }
 
 .portfolio-filters {
   display: flex; flex-wrap: wrap; gap: 10px;
@@ -34,6 +36,7 @@
 }
 .portfolio-card--light .portfolio-card__body h3 { color: var(--ink); }
 .portfolio-card--light .portfolio-card__body p  { color: var(--muted); }
+.portfolio-card--light .portfolio-card__tag { color: var(--orange-text); }
 .portfolio-card[hidden] { display: none; }
 
 .portfolio-empty {

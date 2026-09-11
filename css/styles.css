@@ -22,12 +22,13 @@ h1, h2, h3, h4 { font-family: 'Poppins', sans-serif; line-height: 1.15; }
   --navy-light:  #1C1F4A;
   --navy-mid:    #252860;
   --orange:      #F26A2E;
+  --orange-text: #B9410B;
   --orange-soft: #F5A23B;
   --blue:        #5C83FF;
   --surface:     #F7F5F1;
   --surface-2:   #EDEAE4;
   --ink:         #0F172A;
-  --muted:       #64748B;
+  --muted:       #475569;
   --white:       #FFFFFF;
   --radius-sm:   8px;
   --radius-md:   14px;
@@ -44,9 +45,11 @@ h1, h2, h3, h4 { font-family: 'Poppins', sans-serif; line-height: 1.15; }
   font-weight: 500;
   letter-spacing: .12em;
   text-transform: uppercase;
-  color: var(--orange);
+  color: var(--orange-text);
   margin-bottom: 14px;
 }
+/* Sobre fundo navy o laranja vibrante já tem contraste suficiente (5.7:1) */
+.section--navy .eyebrow { color: var(--orange); }
 
 .accent      { color: var(--orange); }
 .accent-blue { color: var(--blue); }
@@ -61,8 +64,8 @@ h1, h2, h3, h4 { font-family: 'Poppins', sans-serif; line-height: 1.15; }
 }
 .btn:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
 
-.btn--accent        { background: var(--orange); color: #fff; padding: 14px 30px; }
-.btn--accent:hover  { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(242,106,46,.4); background: #df5e25; }
+.btn--accent        { background: var(--orange-text); color: #fff; padding: 14px 30px; }
+.btn--accent:hover  { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(194,68,12,.4); background: #A83A0A; }
 
 .btn--outline       { background: transparent; color: var(--ink); padding: 13px 28px; border: 1.5px solid rgba(15,23,42,.25); }
 .btn--outline:hover { border-color: var(--ink); background: rgba(15,23,42,.04); }
@@ -155,7 +158,9 @@ header:not(.scrolled) .btn--accent { box-shadow: 0 4px 18px rgba(0,0,0,.25); }
 }
 .logo__mark svg { display: block; }
 .logo__zip      { color: var(--ink);    letter-spacing: 0; }
-.logo__page     { color: var(--orange); letter-spacing: 0; margin-left: 0; }
+.logo__page     { color: var(--orange-text); letter-spacing: 0; margin-left: 0; }
+/* Header no topo fica sobre o vídeo escuro do hero: laranja vibrante já tem contraste suficiente ali */
+header:not(.scrolled) .logo__page { color: var(--orange); }
 
 /* Nav links */
 .nav__links {
@@ -316,7 +321,7 @@ header:not(.scrolled) .btn--accent { box-shadow: 0 4px 18px rgba(0,0,0,.25); }
   text-transform: uppercase; color: var(--muted); margin-bottom: 16px;
 }
 .strip__track { display: flex; gap: 32px; width: max-content; animation: marquee 22s linear infinite; }
-.strip__item  { font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 14px; color: rgba(15,23,42,.55); white-space: nowrap; }
+.strip__item  { font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 14px; color: rgba(15,23,42,.68); white-space: nowrap; }
 .strip__sep   { color: rgba(15,23,42,.2); font-weight: 300; }
 
 /* ── SECTION BASE ── */
@@ -353,6 +358,9 @@ header:not(.scrolled) .btn--accent { box-shadow: 0 4px 18px rgba(0,0,0,.25); }
   border: 1px solid rgba(255,255,255,.08);
   border-radius: var(--radius-lg);
   overflow: hidden;
+  display: block;
+  text-decoration: none;
+  color: inherit;
   transition: transform .3s ease, border-color .3s ease;
 }
 .portfolio-card:hover { transform: translateY(-4px); border-color: rgba(92,131,255,.35); }
@@ -381,6 +389,14 @@ header:not(.scrolled) .btn--accent { box-shadow: 0 4px 18px rgba(0,0,0,.25); }
   color: var(--orange); margin-bottom: 10px;
 }
 .portfolio-card__body h3 { font-size: 19px; font-weight: 700; color: #fff; margin-bottom: 8px; }
+.portfolio-card__visit {
+  display: inline-block; margin-left: 4px; font-size: 15px; font-weight: 600;
+  color: var(--blue); opacity: 0; transform: translate(-3px, 3px);
+  transition: opacity .25s ease, transform .25s ease;
+}
+.portfolio-card:hover .portfolio-card__visit,
+.portfolio-card:focus-visible .portfolio-card__visit { opacity: 1; transform: translate(0,0); }
+.portfolio-card:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 .portfolio-card__body p  { font-size: 14px; line-height: 1.65; color: rgba(255,255,255,.6); }
 
 .link-accent {
